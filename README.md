@@ -15,6 +15,17 @@ Published at <https://jvichhi.github.io/france-luxury-treks/> (login required).
   priced and vetted before deciding, plus the two side-by-side comparison
   tables and the trip checklist. Collapsed by default.
 
+## Revised December 2026
+
+ATMB confirmed in October 2026 that the Mont Blanc tunnel closes for fifteen weeks every autumn in both
+2027 and 2028 — so **no Italy** in our week: no Val Veny, no Skyway, no Courmayeur dinner. Day 4 has been
+rebuilt as the Aiguilles Rouges / Lac Blanc day; the cost table no longer carries a tunnel and now carries
+the tourist tax; and a new panel lists four experiences worth paying for (paragliding off Plan de
+l'Aiguille, the Montenvers ice cave, a helicopter over the massif, dinner at the Refuge du Montenvers).
+
+Totals moved from **CAD 7,000–9,100** to **CAD 6,804–8,918**, and the distances on Days 2, 5 and 7 are now
+real road distances rather than estimates.
+
 ## Notes for whoever edits this next
 
 - Everything is a single self-contained `index.html` — no build step, no
